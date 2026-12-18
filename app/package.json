@@ -23,7 +23,7 @@
     "vuex": "^4.1.0"
   },
   "devDependencies": {
-    "@babel/core": "^8.1.5",
+    "@babel/core": "^8.1.7",
     "@babel/preset-env": "^8.1.5",
     "babel-loader": "^10.1.1",
     "cross-env": "^10.1.0",
@@ -36,6 +36,6 @@
     "webpack": "^5.113.0",
     "webpack-bundle-analyzer": "^5.4.3",
     "webpack-cli": "^7.3.3",
-    "webpack-dev-server": "^6.2.1"
+    "webpack-dev-server": "^6.3.0"
   }
 }
